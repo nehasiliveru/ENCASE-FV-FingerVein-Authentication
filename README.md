@@ -163,7 +163,7 @@ python experiments/run_experiments.py   # ~45 min on GPU / ~90 min on CPU
 |:-------|:------|
 | EER | ~0.0004 % |
 | ROC AUC | 1.000000 |
-| Accuracy | ~1.0 |
+| Accuracy | ~100 % |
 | FAR @ EER | ~0.0008 % |
 | FRR @ EER | ~0.0000 % |
 | Genuine pairs | 1,200 |
@@ -171,12 +171,3 @@ python experiments/run_experiments.py   # ~45 min on GPU / ~90 min on CPU
 | Separation ratio | ~52× |
 
 ---
-
-## Citation
-
-```
-Kancharapu R. et al.
-ENCASE-FV: Encrypted Cancelable Authentication System with Homomorphic
-Encryption for Finger Vein Authentication.
-Pattern Analysis and Applications (under review).
-```
