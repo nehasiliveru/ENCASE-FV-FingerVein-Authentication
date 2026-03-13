@@ -1,0 +1,15 @@
+# ENCASE-FV — Dataset Source Links
+
+Primary dataset used in all experiments:
+
+  Name   : MMCBNU_6000
+  URL    : https://huggingface.co/datasets/luyu0311/MMCBNU_6000
+  Format : BMP grayscale finger vein ROI images
+  Size   : 6,000 images (100 subjects × 6 fingers × 10 images)
+
+Other publicly available finger vein datasets (not used in this paper):
+
+  SDUMLA-HMT : http://mla.sdu.edu.cn/sdumla-hmt.html
+  HKPU-FV    : https://www4.comp.polyu.edu.hk/~biometrics/FV_spatial_temporal.htm
+  FV-USM     : http://drfendi.com/fv_usm_database/
+  UTFVP      : https://www.utwente.nl/ewi/ps/research/dataset/

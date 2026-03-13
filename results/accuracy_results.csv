@@ -1,0 +1,46 @@
+metric,value,protocol,notes
+Accuracy (%),100,Standard (600G+600I),Table 3
+Precision (%),100,Standard (600G+600I),Table 3
+Recall / TAR (%),100,Standard (600G+600I),Table 3
+Specificity (%),100,Standard (600G+600I),Table 3
+F1-Score (%),100,Standard (600G+600I),Table 3
+FAR (%),0,Standard (600G+600I),Table 3
+FRR (%),0,Standard (600G+600I),Table 3
+EER (%),0,Standard (600G+600I),Table 3
+ROC AUC,1.0,Standard (600G+600I),Table 3
+d-prime,5.5225,Standard (600G+600I),Table 3
+TP,600,Standard (600G+600I),Table 3
+TN,600,Standard (600G+600I),Table 3
+FP,0,Standard (600G+600I),Table 3
+FN,0,Standard (600G+600I),Table 3
+Total_pairs,1200,Standard (600G+600I),600 genuine + 600 impostor
+Mean_genuine_distance,2.79,Standard (600G+600I),Section 4.2
+Mean_impostor_distance,141.77,Standard (600G+600I),Section 4.2
+EER_threshold,44.87,Standard (600G+600I),Section 3.5 / 4.2
+EER_exhaustive (%),0.0026,Exhaustive all-pairs,Section 1 contribution 4
+ROC_AUC_exhaustive,1.0,Exhaustive all-pairs,Section 1 contribution 4
+d_prime_exhaustive,5.73,Exhaustive all-pairs,Section 1 contribution 4
+Acc_without_CKKS (%),100,Standard w/o CKKS,Table 4
+EER_without_CKKS (%),0,Standard w/o CKKS,Table 4
+FAR_without_CKKS (%),0,Standard w/o CKKS,Table 4
+FRR_without_CKKS (%),0,Standard w/o CKKS,Table 4
+AUC_without_CKKS,1.0,Standard w/o CKKS,Table 4
+Duration_without_CKKS_s,0.143,Standard w/o CKKS,Table 4 (600 identities)
+Acc_with_CKKS (%),100,Standard with CKKS,Table 4
+EER_with_CKKS (%),0,Standard with CKKS,Table 4
+FAR_with_CKKS (%),0,Standard with CKKS,Table 4
+FRR_with_CKKS (%),0,Standard with CKKS,Table 4
+AUC_with_CKKS,1.0,Standard with CKKS,Table 4
+Duration_with_CKKS_s,18.665,Standard with CKKS,Table 4 (600 identities)
+CNN_best_loss,0.0934,Training,Epoch 35 of 40
+CNN_final_loss,0.0981,Training,Epoch 40 of 40
+CNN_epochs,40,Training,Section 4.1
+CNN_params,6714848,Model,Section 4.1
+Embedding_dim,800,Model,Table 2
+RP_output_dim,256,Model,Section 3.3
+MDS_dims,32,Model,Section 3.3
+CKKS_poly_mod,8192,CKKS params,Table 2
+CKKS_scale_bits,40,CKKS params,Table 2 (2^40)
+CKKS_approx_error_bound,0.001,CKKS params,Section 3.5
+Storage_plaintext_KB_per_identity,0.25,Storage,Section 4.3
+Storage_ciphertext_KB_per_identity,326,Storage,Section 4.3
